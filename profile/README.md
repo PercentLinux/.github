@@ -156,6 +156,12 @@ Before contributing, check the contribution notes and project status in the repo
 
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./footer-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./footer.png" />
+  <img src="./footer.png" alt="Percent Linux footer artwork" width="100%" />
+</picture>
+
 <sub><strong>PERCENT LINUX</strong> · Independent by design · Open source by nature</sub><br />
 <sub><em>Patience is a virtue.</em></sub>
 
