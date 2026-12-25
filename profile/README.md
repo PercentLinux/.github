@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/PercentLinux">
-  <img src="./percent-logo.png" alt="Percent Linux" width="170">
+  <img src="./percent-logo.png" alt="Percent Linux" width="210">
 </a>
 
 <br>
