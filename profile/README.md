@@ -85,7 +85,7 @@ There is no company or support department behind the project. Its direction and 
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/SOUllESS-1A160F?style=for-the-badge" alt="Soulless" />
+<img src="https://img.shields.io/badge/SOULLESS-1A160F?style=for-the-badge" alt="Soulless" />
 <img src="https://img.shields.io/badge/WOOD_BARK-30271E?style=for-the-badge" alt="Wood Bark" />
 <img src="https://img.shields.io/badge/BROWN_BEAR-4C4136?style=for-the-badge" alt="Brown Bear" />
 <img src="https://img.shields.io/badge/CHOCOLATE_CHIP-6D5E4F?style=for-the-badge" alt="Chocolate Chip" />
