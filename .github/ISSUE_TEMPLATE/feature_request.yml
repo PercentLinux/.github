@@ -36,5 +36,5 @@ body:
     id: notes
     attributes:
       label: Additional context
-      validations:
-        required: false
+    validations:
+      required: false
