@@ -30,18 +30,18 @@
   <img src="https://img.shields.io/badge/OPEN_SOURCE-YES-6D5E4F?style=flat-square&logo=github&logoColor=white" alt="Open source" />
 </p>
 
-<img width="100%" alt="Percent Shell desktop preview" src="https://raw.githubusercontent.com/irahax/percent-shell/main/.github/assets/hero.jpg" />
+<img width="100%" alt="Percent desktop preview with system information and audio visualizer" src="../images/2026-12-18-180120_impasto.png" />
 
 <table>
   <tr>
     <td width="33.33%">
-      <img width="100%" alt="Desktop and bar styles" src="https://raw.githubusercontent.com/irahax/percent-shell/main/.github/assets/bar-styles.jpg" />
+      <img width="100%" alt="Cyberpunk desktop theme with neon city wallpaper" src="../images/cyberpunk.png" />
     </td>
     <td width="33.33%">
-      <img width="100%" alt="Desktop themes" src="https://raw.githubusercontent.com/irahax/percent-shell/main/.github/assets/desktop-themes.jpg" />
+      <img width="100%" alt="Dark desktop theme preview" src="../images/darkdesktop.png" />
     </td>
     <td width="33.33%">
-      <img width="100%" alt="Desktop settings" src="https://raw.githubusercontent.com/irahax/percent-shell/main/.github/assets/settings.jpg" />
+      <img width="100%" alt="Light desktop theme preview" src="../images/lightdesktop.png" />
     </td>
   </tr>
 </table>
