@@ -30,7 +30,7 @@
   <img src="https://img.shields.io/badge/OPEN_SOURCE-YES-6D5E4F?style=flat-square&logo=github&logoColor=white" alt="Open source" />
 </p>
 
-<img width="100%" alt="Percent desktop preview with system information and audio visualizer" src="../images/2026-12-18-180120_impasto.png" />
+<img width="100%" alt="Percent Shell dark desktop theme preview" src="../images/darkdesktop.png" />
 
 <table>
   <tr>
@@ -38,10 +38,10 @@
       <img width="100%" alt="Cyberpunk desktop theme with neon city wallpaper" src="../images/cyberpunk.png" />
     </td>
     <td width="33.33%">
-      <img width="100%" alt="Dark desktop theme preview" src="../images/darkdesktop.png" />
+      <img width="100%" alt="Light desktop theme preview" src="../images/lightdesktop.png" />
     </td>
     <td width="33.33%">
-      <img width="100%" alt="Light desktop theme preview" src="../images/lightdesktop.png" />
+      <img width="100%" alt="Percent desktop with system information and audio visualizer" src="../images/2026-12-18-180120_impasto.png" />
     </td>
   </tr>
 </table>
