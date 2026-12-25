@@ -108,7 +108,7 @@ Percent is a work in progress. Each repository is the source of truth for its ow
 ## 05 / DESIGN LANGUAGE
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SOUllESS-1A160F?style=for-the-badge" alt="Soulless #1A160F">
+  <img src="https://img.shields.io/badge/SOULLESS-1A160F?style=for-the-badge" alt="Soulless #1A160F">
   <img src="https://img.shields.io/badge/WOOD_BARK-30271E?style=for-the-badge" alt="Wood Bark #30271E">
   <img src="https://img.shields.io/badge/BROWN_BEAR-4C4136?style=for-the-badge" alt="Brown Bear #4C4136">
   <img src="https://img.shields.io/badge/CHOCOLATE_CHIP-6D5E4F?style=for-the-badge" alt="Chocolate Chip #6D5E4F">
