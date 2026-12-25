@@ -15,6 +15,7 @@ It serves two purposes:
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Standards for respectful participation |
 | [SECURITY.md](SECURITY.md) | Private vulnerability reporting guidance |
 | [SUPPORT.md](SUPPORT.md) | Where to ask questions and report problems |
+| [ACCESSIBILITY.md](ACCESSIBILITY.md) | Accessibility practices and reporting barriers |
 | [PULL_REQUEST_TEMPLATE.md](PULL_REQUEST_TEMPLATE.md) | A consistent pull request checklist |
 | [Issue templates](.github/ISSUE_TEMPLATE/) | Structured bug reports and feature requests |
 
