@@ -1,0 +1,40 @@
+name: Feature request
+description: Suggest an improvement for a Percent Linux project.
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Please describe the problem or use case first. A specific implementation is not required."
+  - type: input
+    id: project
+    attributes:
+      label: Project or component
+      description: Which part of the Percent ecosystem is this for?
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or motivation
+      description: What limitation or user need would this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the behavior you would like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional context
+      validations:
+        required: false
