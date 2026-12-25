@@ -23,6 +23,13 @@
   <a href="https://github.com/irahax/Percent-User-Repo">PUR</a>
 </p>
 
+<p>
+  <img src="https://img.shields.io/badge/BASE-Debian-A81D33?style=flat-square&logo=debian&logoColor=white" alt="Debian based" />
+  <img src="https://img.shields.io/badge/DESKTOP-Hyprland-58C4DD?style=flat-square&logo=hyprland&logoColor=black" alt="Hyprland" />
+  <img src="https://img.shields.io/badge/SHELL-Quickshell-6D5E4F?style=flat-square" alt="Quickshell" />
+  <img src="https://img.shields.io/badge/OPEN_SOURCE-YES-6D5E4F?style=flat-square&logo=github&logoColor=white" alt="Open source" />
+</p>
+
 <img width="100%" alt="Percent Shell desktop preview" src="https://raw.githubusercontent.com/irahax/percent-shell/main/.github/assets/hero.jpg" />
 
 <table>
@@ -39,63 +46,117 @@
   </tr>
 </table>
 
-<sub><a href="https://github.com/irahax/percent-shell">Explore the desktop project</a></sub>
-
-</div>
-
-# Percent Linux
-
-<table align="center">
-  <thead>
-    <tr>
-      <th>Project</th>
-      <th>Purpose</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/irahax/percent-linux">Percent Linux</a></td>
-      <td>The Debian-based distribution, system foundation, and installer.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/irahax/Aqua">Aqua</a></td>
-      <td>A package-management frontend built around Debian's APT and dpkg.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/irahax/percent-shell">Percent Shell</a></td>
-      <td>The Quickshell-based desktop experience for the Percent ecosystem.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/irahax/Percent-User-Repo">PUR</a></td>
-      <td>The planned community repository for user-maintained package recipes.</td>
-    </tr>
-  </tbody>
-</table>
-
-## Made by individuals.
-
-Percent Linux is an independent open-source project built in the open. It is developed incrementally, with a focus on useful software, clear documentation, and an ecosystem that can be understood and maintained.
-
-There is no company or support department behind the project. Its direction and pace depend on the time, care, and contributions people can responsibly give.
-
-**Build with us:**  
-[Distribution issues](https://github.com/irahax/percent-linux/issues) · [Aqua issues](https://github.com/irahax/Aqua/issues) · [Shell issues](https://github.com/irahax/percent-shell/issues) · [PUR issues](https://github.com/irahax/Percent-User-Repo/issues)
-
-## The Percent design language
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/SOULLESS-1A160F?style=for-the-badge" alt="Soulless" />
-<img src="https://img.shields.io/badge/WOOD_BARK-30271E?style=for-the-badge" alt="Wood Bark" />
-<img src="https://img.shields.io/badge/BROWN_BEAR-4C4136?style=for-the-badge" alt="Brown Bear" />
-<img src="https://img.shields.io/badge/CHOCOLATE_CHIP-6D5E4F?style=for-the-badge" alt="Chocolate Chip" />
-
-<br />
-
-<sub>Percent Linux · Debian-based · Open source</sub>
+<sub><a href="https://github.com/irahax/percent-shell">Explore the desktop project →</a></sub>
 
 </div>
 
 ---
 
-<sub>Percent Linux is an independent community project. Each repository retains its own history, license, maintainers, and contribution guidelines.</sub>
+## ◈ What is Percent?
+
+Percent is an independent Linux ecosystem built around a simple idea: the operating system should feel coherent from the base system to the desktop and the tools used to manage it.
+
+The project brings together a Debian-based distribution, package-management tooling, a custom desktop experience, and a community package repository. Each part has its own purpose, while sharing a common design direction and a preference for practical, maintainable software.
+
+## ⌘ The ecosystem
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🐧 Percent Linux</h3>
+      <p>The foundation. A Debian-based Linux distribution with its own system identity, installation workflow, and long-term platform direction.</p>
+      <p>
+        <a href="https://github.com/irahax/percent-linux"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Percent Linux repository" /></a>
+        <img src="https://img.shields.io/badge/BASE-Debian-A81D33?style=flat-square&logo=debian&logoColor=white" alt="Debian" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📦 Aqua</h3>
+      <p>The package-management project. Aqua provides a focused interface around Debian's APT and dpkg ecosystem, with room for additional package sources.</p>
+      <p>
+        <a href="https://github.com/irahax/Aqua"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Aqua repository" /></a>
+        <img src="https://img.shields.io/badge/PACKAGING-APT%20%2F%20dpkg-6D5E4F?style=flat-square" alt="APT and dpkg" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🖥️ Percent Shell</h3>
+      <p>The desktop layer. A Quickshell-based environment focused on a connected interface, panels, launchers, settings, and visual consistency.</p>
+      <p>
+        <a href="https://github.com/irahax/percent-shell"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Percent Shell repository" /></a>
+        <img src="https://img.shields.io/badge/DESKTOP-Hyprland-58C4DD?style=flat-square&logo=hyprland&logoColor=black" alt="Hyprland" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧩 PUR</h3>
+      <p>The community package repository. PUR is intended for user-maintained package recipes, separate from the official distribution repositories.</p>
+      <p>
+        <a href="https://github.com/irahax/Percent-User-Repo"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white" alt="PUR repository" /></a>
+        <img src="https://img.shields.io/badge/COMMUNITY-DRIVEN-6D5E4F?style=flat-square" alt="Community driven" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+## ⌁ Project principles
+
+- **Coherence:** system components should work together and share a recognizable identity.
+- **Clarity:** documentation, configuration, and project boundaries should stay understandable.
+- **Maintainability:** prefer focused solutions over unnecessary complexity.
+- **Transparency:** development happens in public repositories, with changes and decisions open to review.
+- **Community:** make room for contributions while keeping package trust and repository boundaries clear.
+
+## ⚙️ Technology
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian" />
+<img src="https://img.shields.io/badge/Linux-181717?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
+<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+<img src="https://img.shields.io/badge/Hyprland-58C4DD?style=for-the-badge&logo=hyprland&logoColor=black" alt="Hyprland" />
+<img src="https://img.shields.io/badge/Quickshell-6D5E4F?style=for-the-badge" alt="Quickshell" />
+
+</div>
+
+## ✦ Made by individuals
+
+Percent Linux is an independent open-source project built in the open. It is developed incrementally, with a focus on useful software, clear documentation, and an ecosystem that can be understood and maintained.
+
+There is no company or support department behind the project. Its direction and pace depend on the time, care, and contributions people can responsibly give.
+
+### Get involved
+
+Whether you are exploring the code, reporting an issue, improving documentation, or proposing a feature, the project is open to thoughtful contributions.
+
+- [Distribution · Issues and ideas](https://github.com/irahax/percent-linux/issues)
+- [Aqua · Issues and ideas](https://github.com/irahax/Aqua/issues)
+- [Percent Shell · Issues and ideas](https://github.com/irahax/percent-shell/issues)
+- [PUR · Issues and ideas](https://github.com/irahax/Percent-User-Repo/issues)
+
+Before contributing, check the contribution notes and project status in the repository you want to work on.
+
+## ◐ The Percent design language
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/SOULLESS-1A160F?style=for-the-badge" alt="Soulless · #1A160F" />
+<img src="https://img.shields.io/badge/WOOD_BARK-30271E?style=for-the-badge" alt="Wood Bark · #30271E" />
+<img src="https://img.shields.io/badge/BROWN_BEAR-4C4136?style=for-the-badge" alt="Brown Bear · #4C4136" />
+<img src="https://img.shields.io/badge/CHOCOLATE_CHIP-6D5E4F?style=for-the-badge" alt="Chocolate Chip · #6D5E4F" />
+
+<br />
+
+<sub>Warm neutrals. Quiet contrast. A consistent visual language.</sub>
+
+</div>
+
+---
+
+<div align="center">
+
+<sub><strong>PERCENT LINUX</strong> · Independent by design · Open source by nature</sub><br />
+<sub><em>Patience is a virtue.</em></sub>
+
+</div>
