@@ -52,18 +52,18 @@
 
 ---
 
-## ◈ What is Percent?
+## <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/circle-percent.svg" width="20" height="20" alt="" /> What is Percent?
 
 Percent is an independent Linux ecosystem built around a simple idea: the operating system should feel coherent from the base system to the desktop and the tools used to manage it.
 
 The project brings together a Debian-based distribution, package-management tooling, a custom desktop experience, and a community package repository. Each part has its own purpose, while sharing a common design direction and a preference for practical, maintainable software.
 
-## ⌘ The ecosystem
+## <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/layers.svg" width="20" height="20" alt="" /> The ecosystem
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🐧 Percent Linux</h3>
+      <h3><img src="https://cdn.simpleicons.org/linux/6D5E4F" width="20" height="20" alt="Linux" /> Percent Linux</h3>
       <p>The foundation. A Debian-based Linux distribution with its own system identity, installation workflow, and long-term platform direction.</p>
       <p>
         <a href="https://github.com/irahax/percent-linux"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Percent Linux repository" /></a>
@@ -71,7 +71,7 @@ The project brings together a Debian-based distribution, package-management tool
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>📦 Aqua</h3>
+      <h3><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/package.svg" width="20" height="20" alt="Package" /> Aqua</h3>
       <p>The package-management project. Aqua provides a focused interface around Debian's APT and dpkg ecosystem, with room for additional package sources.</p>
       <p>
         <a href="https://github.com/irahax/Aqua"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Aqua repository" /></a>
@@ -81,7 +81,7 @@ The project brings together a Debian-based distribution, package-management tool
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🖥️ Percent Shell</h3>
+      <h3><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/monitor.svg" width="20" height="20" alt="Desktop" /> Percent Shell</h3>
       <p>The desktop layer. A Quickshell-based environment focused on a connected interface, panels, launchers, settings, and visual consistency.</p>
       <p>
         <a href="https://github.com/irahax/percent-shell"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Percent Shell repository" /></a>
@@ -89,7 +89,7 @@ The project brings together a Debian-based distribution, package-management tool
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🧩 PUR</h3>
+      <h3><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/puzzle.svg" width="20" height="20" alt="Community packages" /> PUR</h3>
       <p>The community package repository. PUR is intended for user-maintained package recipes, separate from the official distribution repositories.</p>
       <p>
         <a href="https://github.com/irahax/Percent-User-Repo"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white" alt="PUR repository" /></a>
@@ -99,7 +99,7 @@ The project brings together a Debian-based distribution, package-management tool
   </tr>
 </table>
 
-## ⌁ Project principles
+## <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/compass.svg" width="20" height="20" alt="" /> Project principles
 
 - **Coherence:** system components should work together and share a recognizable identity.
 - **Clarity:** documentation, configuration, and project boundaries should stay understandable.
@@ -107,7 +107,7 @@ The project brings together a Debian-based distribution, package-management tool
 - **Transparency:** development happens in public repositories, with changes and decisions open to review.
 - **Community:** make room for contributions while keeping package trust and repository boundaries clear.
 
-## ⚙️ Technology
+## <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/code-2.svg" width="20" height="20" alt="" /> Technology
 
 <div align="center">
 
@@ -120,7 +120,7 @@ The project brings together a Debian-based distribution, package-management tool
 
 </div>
 
-## ✦ Made by individuals
+## <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/users.svg" width="20" height="20" alt="" /> Made by individuals
 
 Percent Linux is an independent open-source project built in the open. It is developed incrementally, with a focus on useful software, clear documentation, and an ecosystem that can be understood and maintained.
 
@@ -137,7 +137,7 @@ Whether you are exploring the code, reporting an issue, improving documentation,
 
 Before contributing, check the contribution notes and project status in the repository you want to work on.
 
-## ◐ The Percent design language
+## <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/palette.svg" width="20" height="20" alt="" /> The Percent design language
 
 <div align="center">
 
