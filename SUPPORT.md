@@ -7,7 +7,7 @@ Percent Linux contains multiple independent but related projects. For the fastes
 - **Bug or regression:** open an issue in the affected repository and use its bug-report template when available.
 - **Feature proposal:** use the feature-request template in the relevant repository.
 - **Usage question:** check that repository's README and documentation first. Use GitHub Discussions when the repository has them enabled.
-- **Security concern:** follow the private process in [SECURITY.md](SECURITY.md). Do not post vulnerability details publicly.
+- **Security concern:** follow the private process in [SECURITY.md](https://github.com/PercentLinux/.github/blob/main/SECURITY.md). Do not post vulnerability details publicly.
 
 ## When reporting a problem
 
